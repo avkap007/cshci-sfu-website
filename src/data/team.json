@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Parmit Chilana",
+    "role": "Associate Professor and Ebco-Eppich Research Chair",
+    "category": "pi",
+    "image": "/images/team/parmit.jpg",
+    "bio": "Associate Professor and Ebco-Eppich Research Chair at the School of Computing Science at Simon Fraser University. Research in human-computer interaction, user-centered help and learning for feature-rich applications, and empowering diverse users with emerging technologies."
+  },
+  {
+    "name": "Eva Mackamul",
+    "role": "Postdoctoral Researcher",
+    "category": "postdoc",
+    "image": "/images/team/eva.jpg"
+  },
+  {
+    "name": "Afra Liu",
+    "role": "PhD Student",
+    "category": "phd",
+    "image": "/images/team/afra.jpg"
+  },
+  {
+    "name": "Anjali Khurana",
+    "role": "PhD Student",
+    "category": "phd",
+    "image": "/images/team/anjali.jpg"
+  },
+  {
+    "name": "David Wong",
+    "role": "PhD Student",
+    "category": "phd",
+    "image": "/images/team/david.jpg"
+  },
+  {
+    "name": "Aham Gupta",
+    "role": "MSc Student",
+    "category": "msc",
+    "image": "/images/team/aham.jpg"
+  },
+  {
+    "name": "Kanak Gautam",
+    "role": "MSc Student",
+    "category": "msc",
+    "image": "/images/team/kanak.jpg"
+  },
+  {
+    "name": "Alex Noh",
+    "role": "MSc Student",
+    "category": "msc",
+    "image": null
+  },
+  {
+    "name": "Huy Bui",
+    "role": "MSc Student",
+    "category": "msc",
+    "image": "/images/team/huy.jpg"
+  }
+]

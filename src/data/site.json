@@ -1,0 +1,19 @@
+{
+  "labName": "LEARN",
+  "labFullName": "LEARN Lab",
+  "tagline": "Learning, Empowering & Advancing Research on Novel Interactions",
+  "university": "Simon Fraser University",
+  "school": "School of Computing Science",
+  "intro": "We are researchers in human-computer interaction at the School of Computing Science at Simon Fraser University focusing on Learning, Empowering & Advancing Research on Novel Interactions. Led by Professor Parmit Chilana, we investigate how people learn, adopt, and make sense of feature-rich software — from generative AI tools to augmented reality — and design interventions that empower diverse users.",
+  "contact": {
+    "address": "TASC1 9415, School of Computing Science, Simon Fraser University, 8888 University Dr E, Burnaby, BC V5A 1S6 Canada",
+    "email": "pchilana@sfu.ca"
+  },
+  "nav": [
+    { "label": "Home", "href": "/" },
+    { "label": "Publications", "href": "/publications.html" },
+    { "label": "People", "href": "/people.html" },
+    { "label": "Teaching", "href": "/teaching.html" }
+  ],
+  "heroImage": "/images/hero-lab.svg"
+}

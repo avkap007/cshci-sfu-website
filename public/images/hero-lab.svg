@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#525252"/>
+      <stop offset="100%" stop-color="#171717"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#g)"/>
+  <ellipse cx="500" cy="520" rx="220" ry="120" fill="#737373" opacity="0.5"/>
+  <ellipse cx="900" cy="480" rx="280" ry="140" fill="#a3a3a3" opacity="0.35"/>
+  <ellipse cx="1150" cy="560" rx="200" ry="100" fill="#737373" opacity="0.45"/>
+  <text x="800" y="460" text-anchor="middle" fill="#fafafa" font-family="Inter, sans-serif" font-size="28" opacity="0.35">Replace with lab photo (public/images/hero-lab.jpg)</text>
+</svg>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LEARN Lab — SFU HCI</title>
+    <meta
+      name="description"
+      content="LEARN Lab at Simon Fraser University — Learning, Empowering & Advancing Research on Novel Interactions."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="site-header"></div>
+
+    <main>
+      <section
+        id="hero"
+        class="relative flex min-h-[min(70vh,520px)] items-end justify-center bg-neutral-800 bg-cover bg-center"
+        aria-label="Lab photo"
+      >
+        <h1 class="relative z-10 mb-10 px-6 text-5xl font-bold tracking-tight text-white md:text-6xl">
+          LEARN Lab
+        </h1>
+      </section>
+
+      <section class="bg-learn-gray py-16 md:py-20">
+        <div class="mx-auto max-w-3xl px-6 text-center leading-relaxed text-neutral-800">
+          <p id="intro-text"></p>
+        </div>
+      </section>
+
+      <section class="py-16 md:py-20">
+        <div class="mx-auto max-w-6xl px-6">
+          <div class="mb-10 flex flex-wrap items-end justify-between gap-4">
+            <h2 class="section-heading">Latest publications</h2>
+            <a href="/publications.html" class="section-link">All publications &gt;</a>
+          </div>
+
+          <div id="publications-carousel" class="relative">
+            <div class="overflow-hidden" data-carousel-viewport>
+              <div class="-ml-4 flex" data-carousel-container></div>
+            </div>
+
+            <div class="mt-6 flex items-center justify-between gap-4" data-carousel-arrows>
+              <div class="flex gap-2">
+                <button
+                  type="button"
+                  data-carousel-prev
+                  class="rounded-full border border-neutral-300 px-4 py-2 text-sm font-medium hover:bg-neutral-50"
+                  aria-label="Previous publications"
+                >
+                  ←
+                </button>
+                <button
+                  type="button"
+                  data-carousel-next
+                  class="rounded-full border border-neutral-300 px-4 py-2 text-sm font-medium hover:bg-neutral-50"
+                  aria-label="Next publications"
+                >
+                  →
+                </button>
+              </div>
+              <div class="flex gap-2" data-carousel-dots aria-label="Publication slides"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="pb-20 pt-4">
+        <div class="mx-auto max-w-6xl px-6">
+          <div class="mb-12 flex flex-wrap items-end justify-between gap-4">
+            <h2 class="section-heading">Our team</h2>
+            <a href="/people.html" class="section-link">All people &gt;</a>
+          </div>
+
+          <div id="team-pi" class="mb-14 flex justify-center"></div>
+          <div id="team-grid" class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4"></div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script type="module" src="/src/js/main.js"></script>
+  </body>
+</html>

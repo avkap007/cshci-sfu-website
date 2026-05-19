@@ -1,0 +1,62 @@
+[
+  {
+    "id": "gpt-prompts-3d",
+    "title": "\"I Just Need GPT to Refine My Prompts\": Rethinking Onboarding and Help-Seeking with Generative 3D Modeling Tools",
+    "authors": "Gautam, K., Bhatia, P., and Chilana, P.",
+    "year": 2026,
+    "venue": "Proceedings of the ACM Conference on Human Factors in Computing Systems (CHI'26)",
+    "featured": true,
+    "image": "/images/publications/placeholder.svg",
+    "paperUrl": "#"
+  },
+  {
+    "id": "ai-literacy-scale",
+    "title": "Tracing Everyday AI Literacy Discussions at Scale: How Online Creative Communities Make Sense of Generative AI",
+    "authors": "Liu, H., Bhatia, P., Vincent, N., and Chilana, P.",
+    "year": 2026,
+    "venue": "Proceedings of the ACM Conference on Human Factors in Computing Systems (CHI'26)",
+    "featured": true,
+    "image": "/images/publications/placeholder.svg",
+    "paperUrl": "#"
+  },
+  {
+    "id": "copilot-automation",
+    "title": "Do It For Me vs. Do It With Me: Investigating User Perceptions of Different Paradigms of Automation in Copilots for Feature-Rich Software",
+    "authors": "Khurana, A., Su, X., Wang, A., and Chilana, P.",
+    "year": 2025,
+    "venue": "Proceedings of the ACM Conference on Human Factors in Computing Systems (CHI'25)",
+    "featured": true,
+    "image": "/images/publications/placeholder.svg",
+    "paperUrl": "#"
+  },
+  {
+    "id": "argestureaid",
+    "title": "ARGESTUREAID: A voice-based, adaptive, and context-aware conversational assistant for supporting mid-air gesture discovery and execution",
+    "authors": "Khurana, A., Karlson, A., Collins, C., Yu, M., Jayaram, V., Benko, H., & Chilana, P.",
+    "year": 2026,
+    "venue": "Proceedings of the ACM (PACM): Interactive Mobile Wearable Ubiquitous Technology (IMWUT)",
+    "featured": true,
+    "image": "/images/publications/placeholder.svg",
+    "paperUrl": "#"
+  },
+  {
+    "id": "self-monitoring-tvcg",
+    "title": "Designing Visual and Interactive Self-Monitoring Interventions to Facilitate Learning: Insights from Informal Learners and Experts",
+    "authors": "Chaudhury, R., and Chilana, P.",
+    "year": 2024,
+    "venue": "IEEE Transactions on Visualization & Computer Graphics (TVCG), 31(2), 1542-1556",
+    "featured": true,
+    "image": "/images/publications/placeholder.svg",
+    "paperUrl": "#"
+  },
+  {
+    "id": "ar-novice-imwut",
+    "title": "\"Do I Just Tap My Headset?\": How Novice Users Discover Gestural Interactions with Consumer Augmented Reality Applications",
+    "authors": "Khurana, A., Glueck, M., and Chilana, P.",
+    "year": 2024,
+    "venue": "Proceedings of the ACM (PACM): IMWUT, 7(4), 1-28",
+    "featured": true,
+    "image": "/images/publications/placeholder.svg",
+    "paperUrl": "#"
+  }
+]

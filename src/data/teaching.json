@@ -1,0 +1,25 @@
+{
+  "intro": "We teach courses on human-computer interaction and interactive systems design at SFU's School of Computing Science.",
+  "courses": [
+    {
+      "code": "CMPT 363",
+      "title": "User Interface Design",
+      "description": "Design and evaluation of interactive systems, with emphasis on user-centered methods and prototyping."
+    },
+    {
+      "code": "CMPT 415/416",
+      "title": "Special Research Project",
+      "description": "Supervised research projects for undergraduate students interested in HCI topics."
+    }
+  ],
+  "programs": [
+    {
+      "title": "CMPT 263 → 363 pathway",
+      "description": "Students can progress from introductory computing topics into hands-on UI/UX design work in our lab's teaching stream."
+    },
+    {
+      "title": "USRA program",
+      "description": "Undergraduate Student Research Awards — contact the lab if you are interested in summer research on HCI and learning technologies."
+    }
+  ]
+}

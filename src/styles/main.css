@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-learn-gray: #f3f4f6;
+}
+
+@layer base {
+  html {
+    @apply scroll-smooth antialiased;
+  }
+
+  body {
+    @apply bg-white font-sans text-neutral-900;
+  }
+
+  a {
+    @apply transition-colors;
+  }
+}
+
+@layer components {
+  .section-heading {
+    @apply text-3xl font-bold tracking-tight md:text-4xl;
+  }
+
+  .section-link {
+    @apply text-sm font-medium text-neutral-700 hover:text-black md:text-base;
+  }
+
+  .publication-card {
+    @apply flex h-full min-w-0 flex-col overflow-hidden rounded-lg border border-neutral-200 bg-white shadow-sm;
+  }
+
+  .publication-card__image {
+    @apply aspect-[16/10] w-full bg-neutral-100 object-cover;
+  }
+
+  .publication-card__body {
+    @apply flex flex-1 flex-col gap-3 p-5;
+  }
+
+  .team-avatar {
+    @apply mx-auto size-28 rounded-full border border-neutral-200 bg-neutral-100 object-cover md:size-32;
+  }
+
+  .team-avatar--pi {
+    @apply size-36 md:size-44;
+  }
+
+  .carousel-slide {
+    @apply min-w-0 flex-[0_0_100%] pl-4;
+  }
+
+  .carousel-slide[data-slides="1"] {
+    @apply flex-[0_0_100%];
+  }
+
+  .carousel-slide[data-slides="2"] {
+    @apply flex-[0_0_100%] sm:flex-[0_0_50%];
+  }
+
+  .carousel-slide[data-slides="3"] {
+    @apply flex-[0_0_100%] sm:flex-[0_0_50%] lg:flex-[0_0_33.333%];
+  }
+
+  .demo-panel {
+    @apply fixed bottom-4 right-4 z-50 max-h-[min(80vh,520px)] w-80 overflow-y-auto rounded-xl border border-neutral-300 bg-white p-4 shadow-2xl;
+  }
+
+  .demo-panel label {
+    @apply mb-1 block text-xs font-medium uppercase tracking-wide text-neutral-500;
+  }
+
+  .demo-panel select,
+  .demo-panel input[type="range"] {
+    @apply w-full;
+  }
+
+  .demo-panel .row {
+    @apply mb-3;
+  }
+}
